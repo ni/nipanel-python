@@ -5,7 +5,7 @@
 **nipanel** is a Python package that provides support for creating and controlling measurement and visualization panels. It's developed by NI and enables Python applications to create Streamlit-based panels that can be served and controlled via gRPC services.
 
 ### Key Repository Information
-- **Language**: Python (3.10+)
+- **Language**: Python (3.11+)
 - **Package Manager**: Poetry 2.1+
 - **Framework**: Uses Streamlit for panel UI, gRPC for communication
 - **Size**: Medium-sized repository (~1300 lines of code in src/)
@@ -64,7 +64,7 @@ poetry run sphinx-build docs docs/_build --builder html --fail-on-warning
 ```
 
 ### Runtime Requirements
-- **Python**: 3.10+
+- **Python**: 3.11+
 - **Poetry**: 2.1+ required for build system
 - **Virtual Environment**: Configured in-project (`.venv/` directory)
 
@@ -97,7 +97,7 @@ tests/
 ├── integration/            # Integration tests
 ├── acceptance/             # End-to-end acceptance tests
 ├── utils/                  # Test utilities and fakes
-└── conftest.py            # Pytest configuration and fixtures
+└── conftest.py             # Pytest configuration and fixtures
 ```
 
 ### Examples
@@ -106,7 +106,7 @@ examples/
 ├── hello/                  # Basic panel example
 ├── all_types/              # Demonstrates all supported data types
 ├── simple_graph/           # Graph visualization example
-├── nidaqmx/               # Hardware integration examples
+├── nidaqmx/                # Hardware integration examples
 └── performance_checker/    # Performance monitoring example
 ```
 
@@ -114,12 +114,12 @@ examples/
 
 The repository uses a comprehensive GitHub Actions pipeline:
 
-1. **check_nipanel.yml**: Runs on Windows, Ubuntu, macOS with Python 3.10, 3.13
+1. **check_nipanel.yml**: Runs on Windows, Ubuntu, macOS with Python 3.11, 3.15
    - Linting with `poetry run nps lint`
    - Type checking with `poetry run mypy`
    - Security scanning with `poetry run bandit -c pyproject.toml -r src/nipanel`
 
-2. **run_unit_tests.yml**: Cross-platform testing (Windows, Ubuntu) with Python 3.10-3.13
+2. **run_unit_tests.yml**: Cross-platform testing (Windows, Ubuntu) with Python 3.11-3.15
    - Unit tests: `poetry run pytest ./tests/unit -v --cov=nipanel --junitxml=test_results/nipanel-{os}-py{version}.xml`
 
 3. **check_docs.yml**: Documentation validation
