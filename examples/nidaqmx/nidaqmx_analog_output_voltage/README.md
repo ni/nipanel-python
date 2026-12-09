@@ -11,7 +11,7 @@ This is a nipanel example that outputs a continuous periodic waveform using an i
 
 ### Prerequisites
 
-- Python 3.10 or later
+- Python 3.11 or later
 - InstrumentStudio 2026 Q1 or later
 - A physical or simulated device, refer to the [NI-DAQmx Python README (Getting Started section)](https://github.com/ni/nidaqmx-python/blob/master/README.rst#getting-started)
 

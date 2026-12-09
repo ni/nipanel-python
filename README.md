@@ -18,7 +18,7 @@ NI created and supports this package.
 
 ## Python Version Support
 
-`nipanel` supports CPython 3.10+.
+`nipanel` supports CPython 3.11+.
 
 ## Installation
 

@@ -8,7 +8,7 @@ This is an example for `nipanel` that demonstrates all supported data types.
 
 ### Required Software
 
-- Python 3.10 or later
+- Python 3.11 or later
 
 ### Usage
 

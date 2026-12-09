@@ -11,7 +11,7 @@ This example measures the performance of a streamlit panel with a graph.
 
 ### Required Software
 
-- Python 3.10 or later
+- Python 3.11 or later
 
 ### Usage
 
