@@ -1568,14 +1568,14 @@ traceloggingdynamic = {version = ">=1.0", markers = "sys_platform == \"win32\""}
 
 [[package]]
 name = "ni-measurementlink-discovery-v1-client"
-version = "1.3.0.dev0"
+version = "1.3.0.dev1"
 description = "gRPC Client for NI Discovery Service"
 optional = false
 python-versions = "<4.0,>=3.11"
 groups = ["main"]
 files = [
-    {file = "ni_measurementlink_discovery_v1_client-1.3.0.dev0-py3-none-any.whl", hash = "sha256:5f2339ab6504189c60fed0e17d59b8a622bcd42820915228e9bce451980c11fd"},
-    {file = "ni_measurementlink_discovery_v1_client-1.3.0.dev0.tar.gz", hash = "sha256:1c6d0f462f494b8cf182fc0372702024f29cbe37bfa5e110a8efc942f7876d27"},
+    {file = "ni_measurementlink_discovery_v1_client-1.3.0.dev1-py3-none-any.whl", hash = "sha256:252aa2d33286e7719b8f0676c235b3c6052ca5155cebab1e93ff71068486b60c"},
+    {file = "ni_measurementlink_discovery_v1_client-1.3.0.dev1.tar.gz", hash = "sha256:953bc74a825e3bbfe86cbd4761cb9777daabe478e8d0acece3b8de60397176cb"},
 ]
 
 [package.dependencies]
@@ -1730,14 +1730,14 @@ hightime = ">=0.2.0"
 
 [[package]]
 name = "nitypes"
-version = "1.2.0.dev0"
+version = "1.2.0.dev1"
 description = "Data types for NI Python APIs"
 optional = false
 python-versions = "<4.0,>=3.11"
 groups = ["main", "examples"]
 files = [
-    {file = "nitypes-1.2.0.dev0-py3-none-any.whl", hash = "sha256:cea60356b4a3bac857a1449131575f9c05de90a927d74272efdf2eefadbe090f"},
-    {file = "nitypes-1.2.0.dev0.tar.gz", hash = "sha256:b8db4802ee8b02a96b4c6f5079b19deb508ac2a03050666d1d37f506afa65ae0"},
+    {file = "nitypes-1.2.0.dev1-py3-none-any.whl", hash = "sha256:855e7028361b0f70a447e72f28201489adfbae1af296b5fec9ec3408d3bc7c37"},
+    {file = "nitypes-1.2.0.dev1.tar.gz", hash = "sha256:3eb11c06168f27c2f62854f8aa37103eb816fda0ff3cb57ab91eac02bd2abdef"},
 ]
 
 [package.dependencies]
